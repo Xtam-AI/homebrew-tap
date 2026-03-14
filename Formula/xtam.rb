@@ -5,21 +5,21 @@
 class Xtam < Formula
   desc "XTAM private artifact registry CLI"
   homepage "https://xtam.ai"
-  version "0.1.0"
+  version "0.1.1"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Xtam-AI/xtam-cli/releases/download/v0.1.0/xtam-0.1.0-darwin-amd64.tar.gz"
-      sha256 "f7832197a9d3a32313fe15723d1371ed83526a43bcd97a24aa04aa5ee74de417"
+      url "https://github.com/Xtam-AI/xtam-cli/releases/download/v0.1.1/xtam-0.1.1-darwin-amd64.tar.gz"
+      sha256 "ecb66f97b2b1b867772192bdd351c974e2ec32db557a13214beb1df1732418c6"
 
       define_method(:install) do
         bin.install "xtam"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Xtam-AI/xtam-cli/releases/download/v0.1.0/xtam-0.1.0-darwin-arm64.tar.gz"
-      sha256 "a59f5d8396932bb7f3da6357f94ca525869c547a1812c41a53024927d65a575e"
+      url "https://github.com/Xtam-AI/xtam-cli/releases/download/v0.1.1/xtam-0.1.1-darwin-arm64.tar.gz"
+      sha256 "9394a1a3079f9ce6a93553eb9a8e0332e775ba1ff592f15d45fbbeb09d96054a"
 
       define_method(:install) do
         bin.install "xtam"
@@ -29,15 +29,15 @@ class Xtam < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Xtam-AI/xtam-cli/releases/download/v0.1.0/xtam-0.1.0-linux-amd64.tar.gz"
-      sha256 "ca14eb550df804647fc49d8b6960b0d21eeab569b1f0debad79d1a9e7d0d973d"
+      url "https://github.com/Xtam-AI/xtam-cli/releases/download/v0.1.1/xtam-0.1.1-linux-amd64.tar.gz"
+      sha256 "4a69375b7647eff089ee055cf3142874da1665684906e75b26e384d2c0570dbc"
       define_method(:install) do
         bin.install "xtam"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Xtam-AI/xtam-cli/releases/download/v0.1.0/xtam-0.1.0-linux-arm64.tar.gz"
-      sha256 "ded87ac88f0e667af8e52dd6d4bbadb7d9ed7286182aa5d7157f46a173276e07"
+      url "https://github.com/Xtam-AI/xtam-cli/releases/download/v0.1.1/xtam-0.1.1-linux-arm64.tar.gz"
+      sha256 "34c5467c96774ad2908c107a22fd8096a417a3e0c3e0225fbd9d83d03fb543f9"
       define_method(:install) do
         bin.install "xtam"
       end
